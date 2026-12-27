@@ -1,0 +1,1871 @@
+{
+  "meta": {
+    "ogygia": "0.17.2-next.95e730b",
+    "spec": "https://pkg.pr.new/ogygia@95e730b",
+    "sha": "95e730b1d3eed17298d73f83e6042068e8f2f42a",
+    "pr": 2530,
+    "mode": "pr",
+    "scope": "fast",
+    "frameworks": [
+      "ogygia",
+      "ogygia-base"
+    ],
+    "passes": 5,
+    "base": {
+      "ogygia": "0.17.2-next.ac47bba",
+      "spec": "https://pkg.pr.new/ogygia@ac47bba",
+      "sha": "ac47bbac75c0b01162738855a7cd3cf2a4064aeb"
+    },
+    "runner": {
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "cores": 4,
+      "memGb": 16
+    },
+    "runAt": "2026-12-06T03:20:07.666Z",
+    "scenarioPasses": 5,
+    "scenarios": [
+      "blog",
+      "docs",
+      "dashboard",
+      "ai-chat",
+      "shop"
+    ]
+  },
+  "generatedWith": "benchmark.ts (port of khromov/interactive-blogs-benchmark)",
+  "posts": [
+    {
+      "id": "small",
+      "words": 8800
+    },
+    {
+      "id": "medium",
+      "words": 23000
+    },
+    {
+      "id": "large",
+      "words": 71000
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "ogygia",
+      "approach": "islands (svelte 5)",
+      "rows": [
+        {
+          "post": "small",
+          "words": 8800,
+          "jsRaw": 188515,
+          "jsBr": 64230,
+          "htmlRaw": 59353,
+          "htmlBr": 11496,
+          "score": 100,
+          "lcp": 1053,
+          "cls": 0,
+          "tbt": 0,
+          "evalMs": 109,
+          "dom": 59
+        },
+        {
+          "post": "medium",
+          "words": 23000,
+          "jsRaw": 188515,
+          "jsBr": 64230,
+          "htmlRaw": 145375,
+          "htmlBr": 13850,
+          "score": 97,
+          "lcp": 2162,
+          "cls": 0,
+          "tbt": 0,
+          "evalMs": 105,
+          "dom": 112
+        },
+        {
+          "post": "large",
+          "words": 71000,
+          "jsRaw": 188515,
+          "jsBr": 64230,
+          "htmlRaw": 434822,
+          "htmlBr": 14406,
+          "score": 91,
+          "lcp": 2852,
+          "cls": 0,
+          "tbt": 0,
+          "evalMs": 106,
+          "dom": 292
+        }
+      ],
+      "avg": {
+        "score": 96,
+        "lcp": 2022,
+        "cls": 0,
+        "tbt": 0,
+        "evalMs": 107,
+        "dom": 154
+      },
+      "samples": {
+        "score": [
+          84,
+          96,
+          96,
+          97,
+          94
+        ],
+        "lcp": [
+          2350,
+          2023,
+          2022,
+          1802,
+          2261
+        ],
+        "cls": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tbt": [
+          410,
+          0,
+          0,
+          0,
+          12
+        ],
+        "evalMs": [
+          399,
+          108,
+          105,
+          108,
+          107
+        ],
+        "dom": [
+          154,
+          154,
+          154,
+          154,
+          154
+        ]
+      }
+    },
+    {
+      "id": "ogygia-base",
+      "approach": "islands (svelte 5)",
+      "rows": [
+        {
+          "post": "small",
+          "words": 8800,
+          "jsRaw": 188515,
+          "jsBr": 64276,
+          "htmlRaw": 59353,
+          "htmlBr": 11533,
+          "score": 100,
+          "lcp": 1052,
+          "cls": 0,
+          "tbt": 0,
+          "evalMs": 107,
+          "dom": 59
+        },
+        {
+          "post": "medium",
+          "words": 23000,
+          "jsRaw": 188515,
+          "jsBr": 64276,
+          "htmlRaw": 145375,
+          "htmlBr": 13825,
+          "score": 100,
+          "lcp": 1502,
+          "cls": 0,
+          "tbt": 0,
+          "evalMs": 107,
+          "dom": 112
+        },
+        {
+          "post": "large",
+          "words": 71000,
+          "jsRaw": 188515,
+          "jsBr": 64276,
+          "htmlRaw": 434822,
+          "htmlBr": 14428,
+          "score": 82,
+          "lcp": 3588,
+          "cls": 0,
+          "tbt": 36,
+          "evalMs": 107,
+          "dom": 292
+        }
+      ],
+      "avg": {
+        "score": 94,
+        "lcp": 2047,
+        "cls": 0,
+        "tbt": 12,
+        "evalMs": 107,
+        "dom": 154
+      },
+      "samples": {
+        "score": [
+          93,
+          97,
+          97,
+          94,
+          93
+        ],
+        "lcp": [
+          2268,
+          1802,
+          1802,
+          2261,
+          2269
+        ],
+        "cls": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tbt": [
+          12,
+          0,
+          0,
+          12,
+          12
+        ],
+        "evalMs": [
+          106,
+          106,
+          110,
+          107,
+          105
+        ],
+        "dom": [
+          154,
+          154,
+          154,
+          154,
+          154
+        ]
+      }
+    }
+  ],
+  "scenarios": {
+    "blog": {
+      "title": "Blog: long static posts with five counters",
+      "routes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "steps": [
+        "counter"
+      ],
+      "frameworks": [
+        {
+          "id": "ogygia",
+          "approach": "islands (svelte 5)",
+          "served": "static",
+          "metrics": {
+            "jsBr:small": 64230,
+            "htmlBr:small": 11496,
+            "jsBr:medium": 64230,
+            "htmlBr:medium": 13850,
+            "jsBr:large": 64230,
+            "htmlBr:large": 14406,
+            "jsBr": 64230,
+            "htmlBr": 13251,
+            "inp:counter": 16,
+            "resp:counter": 2.3,
+            "inp": 16,
+            "resp": 2.3,
+            "navMs": 252.1,
+            "visitBr": 237038,
+            "heapMb": 2.715,
+            "locCode": 51,
+            "locConfig": 38,
+            "loc": 89
+          },
+          "samples": {
+            "inp:counter": [
+              176,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:counter": [
+              3,
+              2.1,
+              2.3,
+              2.5,
+              2.2
+            ],
+            "inp": [
+              176,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              3,
+              2.1,
+              2.3,
+              2.5,
+              2.2
+            ],
+            "navMs": [
+              274.5,
+              277.3,
+              239.4,
+              252.1,
+              245.9
+            ],
+            "visitBr": [
+              237038,
+              237038,
+              237038,
+              237038,
+              237038
+            ],
+            "heapMb": [
+              2.713,
+              2.717,
+              2.714,
+              2.718,
+              2.715
+            ]
+          }
+        },
+        {
+          "id": "ogygia-base",
+          "approach": "islands (svelte 5)",
+          "served": "static",
+          "metrics": {
+            "jsBr:small": 64276,
+            "htmlBr:small": 11533,
+            "jsBr:medium": 64276,
+            "htmlBr:medium": 13825,
+            "jsBr:large": 64276,
+            "htmlBr:large": 14428,
+            "jsBr": 64276,
+            "htmlBr": 13262,
+            "inp:counter": 16,
+            "resp:counter": 2.2,
+            "inp": 16,
+            "resp": 2.2,
+            "navMs": 248.5,
+            "visitBr": 237210,
+            "heapMb": 2.717,
+            "locCode": 51,
+            "locConfig": 38,
+            "loc": 89
+          },
+          "samples": {
+            "inp:counter": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:counter": [
+              3.5,
+              2.2,
+              2,
+              2.1,
+              2.3
+            ],
+            "inp": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              3.5,
+              2.2,
+              2,
+              2.1,
+              2.3
+            ],
+            "navMs": [
+              250.7,
+              256.9,
+              246.8,
+              193,
+              248.5
+            ],
+            "visitBr": [
+              237210,
+              237210,
+              237210,
+              237210,
+              237210
+            ],
+            "heapMb": [
+              2.718,
+              2.715,
+              2.717,
+              2.716,
+              2.717
+            ]
+          }
+        }
+      ]
+    },
+    "docs": {
+      "title": "Docs: 300 generated pages with sidebar, search, code tabs and a table of contents",
+      "routes": [
+        "first",
+        "mid"
+      ],
+      "steps": [
+        "tabs",
+        "search"
+      ],
+      "frameworks": [
+        {
+          "id": "ogygia",
+          "approach": "prerendered, islands, ogygia router",
+          "served": "static",
+          "metrics": {
+            "jsBr:first": 56449,
+            "htmlBr:first": 4306,
+            "jsBr:mid": 56022,
+            "htmlBr:mid": 4340,
+            "jsBr": 56236,
+            "htmlBr": 4323,
+            "inp:tabs": 16,
+            "resp:tabs": 2,
+            "inp:search": 16,
+            "resp:search": 1.8,
+            "inp": 16,
+            "resp": 2.1,
+            "navMs": 165.6,
+            "visitBr": 106037,
+            "heapMb": 4.459,
+            "score": 100,
+            "lcp": 904.8,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 88.1,
+            "buildMs": 6239,
+            "outBytes": 18128093,
+            "locCode": 62,
+            "locConfig": 16,
+            "loc": 78
+          },
+          "samples": {
+            "inp:tabs": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:tabs": [
+              1.8,
+              2,
+              2.2,
+              2.1,
+              1.9
+            ],
+            "inp:search": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:search": [
+              1.8,
+              1.9,
+              1.3,
+              1.7,
+              5.2
+            ],
+            "inp": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              1.8,
+              2,
+              2.2,
+              2.1,
+              5.2
+            ],
+            "navMs": [
+              165.6,
+              169.8,
+              161.5,
+              169.7,
+              161.2
+            ],
+            "visitBr": [
+              106037,
+              106037,
+              106037,
+              106037,
+              106037
+            ],
+            "heapMb": [
+              4.45,
+              4.479,
+              4.458,
+              4.459,
+              4.459
+            ],
+            "score": [
+              100,
+              100,
+              99,
+              100,
+              99
+            ],
+            "lcp": [
+              901.1,
+              904.1,
+              1694.7,
+              904.8,
+              1696.6
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              84.2,
+              81.3,
+              99.6,
+              91.9,
+              88.1
+            ]
+          }
+        },
+        {
+          "id": "ogygia-base",
+          "approach": "prerendered, islands, ogygia router",
+          "served": "static",
+          "metrics": {
+            "jsBr:first": 56449,
+            "htmlBr:first": 4300,
+            "jsBr:mid": 56022,
+            "htmlBr:mid": 4348,
+            "jsBr": 56236,
+            "htmlBr": 4324,
+            "inp:tabs": 16,
+            "resp:tabs": 1.9,
+            "inp:search": 16,
+            "resp:search": 1.8,
+            "inp": 16,
+            "resp": 2.4,
+            "navMs": 162.1,
+            "visitBr": 106024,
+            "heapMb": 4.459,
+            "score": 100,
+            "lcp": 904.5,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 84,
+            "buildMs": 5653,
+            "outBytes": 18128097,
+            "locCode": 62,
+            "locConfig": 16,
+            "loc": 78
+          },
+          "samples": {
+            "inp:tabs": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:tabs": [
+              1.9,
+              2,
+              1.7,
+              1.8,
+              2.8
+            ],
+            "inp:search": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:search": [
+              1.6,
+              1.8,
+              5.2,
+              2.4,
+              1.5
+            ],
+            "inp": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              1.9,
+              2,
+              5.2,
+              2.4,
+              2.8
+            ],
+            "navMs": [
+              162.1,
+              169.5,
+              161.8,
+              165.8,
+              161.7
+            ],
+            "visitBr": [
+              106024,
+              106024,
+              106024,
+              106024,
+              106024
+            ],
+            "heapMb": [
+              4.479,
+              4.479,
+              4.457,
+              4.452,
+              4.459
+            ],
+            "score": [
+              100,
+              99,
+              99,
+              100,
+              100
+            ],
+            "lcp": [
+              901.4,
+              1699.8,
+              1697.6,
+              903.3,
+              904.5
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              84,
+              84.9,
+              87.6,
+              82.8,
+              81.4
+            ]
+          }
+        }
+      ]
+    },
+    "dashboard": {
+      "title": "Dashboard: live cards and chart, a static chart, a sortable and filterable 1,000-row table",
+      "routes": [
+        "home"
+      ],
+      "steps": [
+        "sort",
+        "sort-toggle",
+        "filter",
+        "status"
+      ],
+      "frameworks": [
+        {
+          "id": "ogygia",
+          "approach": "server-rendered per request, islands",
+          "served": "server",
+          "metrics": {
+            "jsBr:home": 50223,
+            "htmlBr:home": 22488,
+            "jsBr": 50223,
+            "htmlBr": 22488,
+            "inp:sort": 320,
+            "resp:sort": 5.6,
+            "inp:sort-toggle": 368,
+            "resp:sort-toggle": 4.3,
+            "inp:filter": 104,
+            "resp:filter": 1.8,
+            "inp:status": 16,
+            "resp:status": 2.5,
+            "updateMs": 2.5,
+            "inp": 368,
+            "resp": 5.9,
+            "heapMb": 3.682,
+            "score": 95,
+            "lcp": 2422.8,
+            "cls": 0.013,
+            "tbt": 45,
+            "evalMs": 246.3,
+            "ttfb": 27.1,
+            "htmlMs": 27.6,
+            "p50": 245,
+            "p99": 496,
+            "vps": 36.5,
+            "reqsPerView": 1,
+            "buildMs": 5392,
+            "outBytes": 396694,
+            "locCode": 33,
+            "locConfig": 16,
+            "loc": 49
+          },
+          "samples": {
+            "inp:sort": [
+              320,
+              272,
+              328,
+              328,
+              320
+            ],
+            "resp:sort": [
+              4.9,
+              1.2,
+              5.9,
+              6,
+              5.6
+            ],
+            "inp:sort-toggle": [
+              352,
+              424,
+              368,
+              384,
+              352
+            ],
+            "resp:sort-toggle": [
+              5.7,
+              15.2,
+              2.5,
+              4.3,
+              2
+            ],
+            "inp:filter": [
+              96,
+              104,
+              104,
+              104,
+              112
+            ],
+            "resp:filter": [
+              1.7,
+              2.6,
+              1.7,
+              2.5,
+              1.8
+            ],
+            "inp:status": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:status": [
+              5.4,
+              2.5,
+              3.9,
+              1.7,
+              2.2
+            ],
+            "updateMs": [
+              2.3,
+              2.5,
+              2.4,
+              2.9,
+              2.7
+            ],
+            "inp": [
+              352,
+              424,
+              368,
+              384,
+              352
+            ],
+            "resp": [
+              5.7,
+              15.2,
+              5.9,
+              6,
+              5.6
+            ],
+            "heapMb": [
+              3.678,
+              3.682,
+              3.682,
+              3.682,
+              3.682
+            ],
+            "score": [
+              95,
+              95,
+              95,
+              95,
+              95
+            ],
+            "lcp": [
+              2422.8,
+              2421.1,
+              2424.3,
+              2426.7,
+              2414.2
+            ],
+            "cls": [
+              0.013,
+              0.013,
+              0.013,
+              0.013,
+              0.013
+            ],
+            "tbt": [
+              44,
+              48.5,
+              45,
+              43.5,
+              48
+            ],
+            "evalMs": [
+              239.6,
+              247.4,
+              253.2,
+              244.7,
+              246.3
+            ],
+            "ttfb": [
+              28,
+              27.1,
+              26.2,
+              28.4,
+              27.1
+            ],
+            "htmlMs": [
+              28.6,
+              27.5,
+              26.6,
+              28.8,
+              27.6
+            ],
+            "p50": [
+              245,
+              244,
+              240,
+              246,
+              248
+            ],
+            "p99": [
+              1247,
+              494,
+              488,
+              496,
+              505
+            ],
+            "vps": [
+              33.7,
+              36.8,
+              37,
+              36.5,
+              36
+            ],
+            "reqsPerView": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "ogygia-base",
+          "approach": "server-rendered per request, islands",
+          "served": "server",
+          "metrics": {
+            "jsBr:home": 50211,
+            "htmlBr:home": 22495,
+            "jsBr": 50211,
+            "htmlBr": 22495,
+            "inp:sort": 312,
+            "resp:sort": 3.2,
+            "inp:sort-toggle": 400,
+            "resp:sort-toggle": 3.2,
+            "inp:filter": 96,
+            "resp:filter": 1.6,
+            "inp:status": 16,
+            "resp:status": 2.2,
+            "updateMs": 2.6,
+            "inp": 400,
+            "resp": 4.3,
+            "heapMb": 3.703,
+            "score": 95,
+            "lcp": 2425,
+            "cls": 0.013,
+            "tbt": 47.5,
+            "evalMs": 257.5,
+            "ttfb": 28.1,
+            "htmlMs": 28.5,
+            "p50": 241,
+            "p99": 1011,
+            "vps": 36.7,
+            "reqsPerView": 1,
+            "buildMs": 5356,
+            "outBytes": 396685,
+            "locCode": 33,
+            "locConfig": 16,
+            "loc": 49
+          },
+          "samples": {
+            "inp:sort": [
+              304,
+              272,
+              312,
+              312,
+              320
+            ],
+            "resp:sort": [
+              3.6,
+              2,
+              3.1,
+              3.2,
+              5.1
+            ],
+            "inp:sort-toggle": [
+              424,
+              400,
+              352,
+              368,
+              440
+            ],
+            "resp:sort-toggle": [
+              18.7,
+              3.2,
+              3.7,
+              0.9,
+              2.1
+            ],
+            "inp:filter": [
+              96,
+              96,
+              96,
+              104,
+              112
+            ],
+            "resp:filter": [
+              1.2,
+              1.6,
+              1.4,
+              1.6,
+              2.7
+            ],
+            "inp:status": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:status": [
+              2.5,
+              4.3,
+              1.2,
+              1.6,
+              2.2
+            ],
+            "updateMs": [
+              2.7,
+              2.3,
+              2.2,
+              2.6,
+              3
+            ],
+            "inp": [
+              424,
+              400,
+              352,
+              368,
+              440
+            ],
+            "resp": [
+              18.7,
+              4.3,
+              3.7,
+              3.2,
+              5.1
+            ],
+            "heapMb": [
+              3.71,
+              3.709,
+              3.682,
+              3.681,
+              3.703
+            ],
+            "score": [
+              95,
+              95,
+              95,
+              95,
+              95
+            ],
+            "lcp": [
+              2425,
+              2423.7,
+              2427,
+              2419,
+              2431.4
+            ],
+            "cls": [
+              0.013,
+              0.013,
+              0.013,
+              0.013,
+              0.013
+            ],
+            "tbt": [
+              46,
+              47,
+              54.5,
+              47.5,
+              56
+            ],
+            "evalMs": [
+              247.6,
+              261.5,
+              257.5,
+              247.7,
+              262.8
+            ],
+            "ttfb": [
+              28.1,
+              27.1,
+              28.7,
+              26.4,
+              29.4
+            ],
+            "htmlMs": [
+              28.5,
+              27.5,
+              29,
+              27,
+              29.7
+            ],
+            "p50": [
+              238,
+              240,
+              241,
+              242,
+              249
+            ],
+            "p99": [
+              1250,
+              483,
+              1020,
+              1011,
+              648
+            ],
+            "vps": [
+              34,
+              37.3,
+              36.7,
+              36.8,
+              35.8
+            ],
+            "reqsPerView": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "ai-chat": {
+      "title": "AI chat: a 120-message history, streamed markdown replies with tool calls",
+      "routes": [
+        "chat"
+      ],
+      "steps": [
+        "type-streaming",
+        "toggle-tool"
+      ],
+      "frameworks": [
+        {
+          "id": "ogygia",
+          "approach": "server-rendered per request, chat island",
+          "served": "server",
+          "metrics": {
+            "jsBr:chat": 50114,
+            "htmlBr:chat": 9520,
+            "jsBr": 50114,
+            "htmlBr": 9520,
+            "ttft": 94.7,
+            "streamMs": 2082.8,
+            "inp:type-streaming": 112,
+            "resp:type-streaming": 1.4,
+            "inp:toggle-tool": 24,
+            "resp:toggle-tool": 2.1,
+            "inp": 112,
+            "resp": 2.1,
+            "heapMb": 3.282,
+            "score": 100,
+            "lcp": 1056.2,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 94.7,
+            "ttfb": 2.6,
+            "htmlMs": 2.7,
+            "p50": 15,
+            "p99": 41,
+            "vps": 554.3,
+            "reqsPerView": 1,
+            "ttfc": 48.2,
+            "streamTotal": 2046.8,
+            "buildMs": 5123,
+            "outBytes": 384250,
+            "locCode": 35,
+            "locConfig": 16,
+            "loc": 51
+          },
+          "samples": {
+            "ttft": [
+              94.7,
+              86.2,
+              78.2,
+              110.5,
+              100.1
+            ],
+            "streamMs": [
+              2094,
+              2070.7,
+              2060.6,
+              2095,
+              2082.8
+            ],
+            "inp:type-streaming": [
+              136,
+              136,
+              104,
+              112,
+              112
+            ],
+            "resp:type-streaming": [
+              1.8,
+              1.4,
+              1.7,
+              1.3,
+              1.2
+            ],
+            "inp:toggle-tool": [
+              24,
+              24,
+              24,
+              16,
+              16
+            ],
+            "resp:toggle-tool": [
+              1.6,
+              2.1,
+              2.9,
+              1.2,
+              5.3
+            ],
+            "inp": [
+              136,
+              136,
+              104,
+              112,
+              112
+            ],
+            "resp": [
+              1.8,
+              2.1,
+              2.9,
+              1.3,
+              5.3
+            ],
+            "heapMb": [
+              3.282,
+              3.282,
+              3.282,
+              3.282,
+              3.282
+            ],
+            "score": [
+              100,
+              99,
+              100,
+              100,
+              100
+            ],
+            "lcp": [
+              1056,
+              1711.5,
+              1053.5,
+              1074.5,
+              1056.2
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              96.7,
+              92.9,
+              98.8,
+              92.2,
+              94.7
+            ],
+            "ttfb": [
+              3.1,
+              2.9,
+              2.5,
+              2.6,
+              2.6
+            ],
+            "htmlMs": [
+              3.2,
+              3,
+              2.6,
+              2.7,
+              2.6
+            ],
+            "p50": [
+              17,
+              16,
+              15,
+              15,
+              14
+            ],
+            "p99": [
+              43,
+              41,
+              41,
+              40,
+              39
+            ],
+            "vps": [
+              503,
+              529.3,
+              554.3,
+              559.8,
+              566.5
+            ],
+            "reqsPerView": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "ttfc": [
+              49.3,
+              49.7,
+              47.8,
+              47,
+              48.2
+            ],
+            "streamTotal": [
+              2046.5,
+              2046.8,
+              2055.2,
+              2055,
+              2040.2
+            ]
+          }
+        },
+        {
+          "id": "ogygia-base",
+          "approach": "server-rendered per request, chat island",
+          "served": "server",
+          "metrics": {
+            "jsBr:chat": 50122,
+            "htmlBr:chat": 9495,
+            "jsBr": 50122,
+            "htmlBr": 9495,
+            "ttft": 91.8,
+            "streamMs": 2077.1,
+            "inp:type-streaming": 136,
+            "resp:type-streaming": 1.1,
+            "inp:toggle-tool": 16,
+            "resp:toggle-tool": 2,
+            "inp": 136,
+            "resp": 2,
+            "heapMb": 3.282,
+            "score": 100,
+            "lcp": 1055.9,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 95,
+            "ttfb": 2.6,
+            "htmlMs": 2.7,
+            "p50": 15,
+            "p99": 41,
+            "vps": 543.5,
+            "reqsPerView": 1,
+            "ttfc": 48.5,
+            "streamTotal": 2050.3,
+            "buildMs": 5237,
+            "outBytes": 384270,
+            "locCode": 35,
+            "locConfig": 16,
+            "loc": 51
+          },
+          "samples": {
+            "ttft": [
+              77.7,
+              99.4,
+              100.2,
+              90,
+              91.8
+            ],
+            "streamMs": [
+              2077.1,
+              2084.3,
+              2085.5,
+              2075.2,
+              2075.8
+            ],
+            "inp:type-streaming": [
+              136,
+              104,
+              136,
+              136,
+              112
+            ],
+            "resp:type-streaming": [
+              0.8,
+              1.9,
+              1.1,
+              1.4,
+              1.1
+            ],
+            "inp:toggle-tool": [
+              24,
+              16,
+              24,
+              16,
+              16
+            ],
+            "resp:toggle-tool": [
+              2,
+              2.1,
+              1.5,
+              2.5,
+              1.3
+            ],
+            "inp": [
+              136,
+              104,
+              136,
+              136,
+              112
+            ],
+            "resp": [
+              2,
+              2.1,
+              1.5,
+              2.5,
+              1.3
+            ],
+            "heapMb": [
+              3.282,
+              3.282,
+              3.279,
+              3.282,
+              3.282
+            ],
+            "score": [
+              100,
+              100,
+              99,
+              100,
+              99
+            ],
+            "lcp": [
+              1055.9,
+              1054.8,
+              1719.4,
+              1054.3,
+              1710.7
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              106.5,
+              94.8,
+              103.6,
+              95,
+              89.6
+            ],
+            "ttfb": [
+              3.1,
+              2.6,
+              3.1,
+              2.5,
+              2.6
+            ],
+            "htmlMs": [
+              3.2,
+              2.7,
+              3.2,
+              2.5,
+              2.7
+            ],
+            "p50": [
+              16,
+              16,
+              15,
+              14,
+              15
+            ],
+            "p99": [
+              42,
+              41,
+              41,
+              38,
+              41
+            ],
+            "vps": [
+              508.7,
+              534.8,
+              543.5,
+              569.3,
+              547
+            ],
+            "reqsPerView": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "ttfc": [
+              49.2,
+              48.5,
+              47.9,
+              47.9,
+              49
+            ],
+            "streamTotal": [
+              2051.8,
+              2051.8,
+              2034.8,
+              2045.8,
+              2050.3
+            ]
+          }
+        }
+      ]
+    },
+    "shop": {
+      "title": "Shop: product grid and pages, cacheable HTML with a personal greeting and cart count",
+      "routes": [
+        "home",
+        "product"
+      ],
+      "steps": [
+        "add"
+      ],
+      "frameworks": [
+        {
+          "id": "ogygia",
+          "approach": "prerendered, server islands for the personal bits, ogygia router",
+          "served": "server",
+          "metrics": {
+            "jsBr:home": 39888,
+            "htmlBr:home": 1306,
+            "jsBr:product": 40471,
+            "htmlBr:product": 1347,
+            "jsBr": 40180,
+            "htmlBr": 1327,
+            "personalMs": 931.5,
+            "inp:add": 16,
+            "resp:add": 127,
+            "inp": 16,
+            "resp": 127,
+            "navMs": 111.7,
+            "visitBr": 84072,
+            "heapMb": 3.832,
+            "score": 100,
+            "lcp": 756.5,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 79,
+            "ttfb": 0.5,
+            "htmlMs": 0.6,
+            "p50": 2,
+            "p99": 6,
+            "vps": 2170.5,
+            "reqsPerView": 2,
+            "cacheable": 1,
+            "buildMs": 5956,
+            "outBytes": 1105318,
+            "locCode": 85,
+            "locConfig": 16,
+            "loc": 101
+          },
+          "samples": {
+            "personalMs": [
+              932.7,
+              923.6,
+              925.8,
+              939.3,
+              931.5
+            ],
+            "inp:add": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:add": [
+              127,
+              126.8,
+              127.6,
+              126.4,
+              127.5
+            ],
+            "inp": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              127,
+              126.8,
+              127.6,
+              126.4,
+              127.5
+            ],
+            "navMs": [
+              121.3,
+              110.2,
+              111.6,
+              111.7,
+              117.3
+            ],
+            "visitBr": [
+              84072,
+              84072,
+              84072,
+              84072,
+              84072
+            ],
+            "heapMb": [
+              3.831,
+              3.832,
+              3.832,
+              3.832,
+              3.832
+            ],
+            "score": [
+              99,
+              99,
+              100,
+              100,
+              100
+            ],
+            "lcp": [
+              1686.7,
+              1680.4,
+              752.8,
+              756.5,
+              752.1
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              77,
+              79,
+              84.3,
+              75.5,
+              80
+            ],
+            "ttfb": [
+              0.5,
+              0.9,
+              0.8,
+              0.4,
+              0.4
+            ],
+            "htmlMs": [
+              0.6,
+              1,
+              0.9,
+              0.5,
+              0.5
+            ],
+            "p50": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "p99": [
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "vps": [
+              2020.5,
+              2132.9,
+              2188.5,
+              2185.4,
+              2170.5
+            ],
+            "reqsPerView": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "id": "ogygia-base",
+          "approach": "prerendered, server islands for the personal bits, ogygia router",
+          "served": "server",
+          "metrics": {
+            "jsBr:home": 39906,
+            "htmlBr:home": 1305,
+            "jsBr:product": 40489,
+            "htmlBr:product": 1352,
+            "jsBr": 40198,
+            "htmlBr": 1329,
+            "personalMs": 924.8,
+            "inp:add": 16,
+            "resp:add": 127.7,
+            "inp": 16,
+            "resp": 127.7,
+            "navMs": 111.8,
+            "visitBr": 84072,
+            "heapMb": 3.832,
+            "score": 100,
+            "lcp": 756.3,
+            "cls": 0,
+            "tbt": 0,
+            "evalMs": 76.1,
+            "ttfb": 0.5,
+            "htmlMs": 0.6,
+            "p50": 2,
+            "p99": 6,
+            "vps": 2166.4,
+            "reqsPerView": 2,
+            "cacheable": 1,
+            "buildMs": 5917,
+            "outBytes": 1105341,
+            "locCode": 85,
+            "locConfig": 16,
+            "loc": 101
+          },
+          "samples": {
+            "personalMs": [
+              953.3,
+              924.8,
+              937.9,
+              924.3,
+              907.4
+            ],
+            "inp:add": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp:add": [
+              125.2,
+              135.5,
+              127.4,
+              127.9,
+              127.7
+            ],
+            "inp": [
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "resp": [
+              125.2,
+              135.5,
+              127.4,
+              127.9,
+              127.7
+            ],
+            "navMs": [
+              111.4,
+              115.3,
+              111.1,
+              111.8,
+              112.2
+            ],
+            "visitBr": [
+              84072,
+              84072,
+              84072,
+              84072,
+              84072
+            ],
+            "heapMb": [
+              3.832,
+              3.832,
+              3.832,
+              3.832,
+              3.832
+            ],
+            "score": [
+              100,
+              100,
+              99,
+              100,
+              99
+            ],
+            "lcp": [
+              756.3,
+              752.7,
+              1682.7,
+              753.9,
+              1682.5
+            ],
+            "cls": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "tbt": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "evalMs": [
+              73.9,
+              78.8,
+              77.9,
+              76.1,
+              75.2
+            ],
+            "ttfb": [
+              0.5,
+              0.5,
+              0.9,
+              0.6,
+              0.5
+            ],
+            "htmlMs": [
+              0.6,
+              0.5,
+              1,
+              0.6,
+              0.6
+            ],
+            "p50": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "p99": [
+              6,
+              6,
+              6,
+              4,
+              6
+            ],
+            "vps": [
+              2049.2,
+              2207.6,
+              2166.4,
+              2294.5,
+              2138.6
+            ],
+            "reqsPerView": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
