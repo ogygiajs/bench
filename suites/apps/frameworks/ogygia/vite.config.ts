@@ -19,7 +19,7 @@ export default defineConfig({
 		sveltekit({
 			adapter: adapter({ strict: true }),
 			extensions: extensions(),
-			preprocess: [vitePreprocess(), ...preprocess()],
+			preprocess: [...preprocess(), vitePreprocess()],
 			prerender: { entries: ['*', '/posts/small', '/posts/medium', '/posts/large'] },
 			compilerOptions: {
 				runes: ({ filename }) =>
